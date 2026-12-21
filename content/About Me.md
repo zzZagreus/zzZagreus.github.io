@@ -15,4 +15,5 @@ title: About Me
 </div>
 
 
-**Working for a story worth telling well.**
+**Work for a story wotrh better telling.**
+

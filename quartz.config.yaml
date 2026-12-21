@@ -223,9 +223,7 @@ plugins:
       priority: 10
   - source: "@quartz-community/footer"
     enabled: true
-    options:
-      links:
-        GitHub: https://github.com/zzzagreus
+
     layout:
       position: footer
       priority: 50

@@ -22,3 +22,11 @@
   font-size: 15px;
 }
 
+/* ===== 全站页脚座右铭 ===== */
+footer::before {
+  content: "Once I see, the right to inaction is lost.\A 当我看见的时候，我就失去了不作为的权利。";
+  white-space: pre-wrap;
+  display: block;
+  font-style: italic;
+  margin-bottom: 0.8rem;
+}

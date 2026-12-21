@@ -2,6 +2,6 @@
 title: Blogs
 ---
 
-非技术性的文字，与笔记同一机制：Typora 写好 `.md` 直接放进来。
+Pure human writing without AI.
 
-- [[随笔样例]]
+- [[写在焦虑年代]]

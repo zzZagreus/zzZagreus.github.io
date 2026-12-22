@@ -24,4 +24,4 @@ title: 首页
 - **Notes**（学习笔记）→ [[Note/index|Notes]]
 - **Questions**（习题集）→ [[Question/index|Questions]]
 - **Blog**（随笔随想）→ [[Thoughts/index|Blog]]
-  - [[Blog/Logic/index|《数理逻辑基础辅助学习》]]
+  - [[Thoughts/数理逻辑基础辅助学习|《数理逻辑基础辅助学习》]]
